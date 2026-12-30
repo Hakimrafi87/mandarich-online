@@ -1,0 +1,119 @@
+{
+  "site": {
+    "name": "Mandarich Online",
+    "domain": "https://mandarichonline.com",
+    "copyrightYear": 2026,
+    "mandarichId": {
+      "home": "https://mandarich.id/",
+      "program": "https://mandarich.id/program/",
+      "kosakataHsk1": "https://mandarich.id/kosakata-hsk-1/",
+      "kosakataHsk2": "https://mandarich.id/kosakata-hsk-2/",
+      "blog": "https://mandarich.id/blog/",
+      "tentangKami": "https://mandarich.id/tentang-kami/"
+    },
+    "social": {
+      "instagram": "perlu diisi",
+      "tiktok": "perlu diisi"
+    }
+  },
+  "whatsapp": {
+    "number": "6281234569417",
+    "display": "0812-3456-9417",
+    "templates": {
+      "placement_test": "Halo Mandarich Online, saya ingin mengatur placement test bersama laoshi.",
+      "kelas": "Halo Mandarich Online, saya tertarik dengan kelas [nama kelas]. Kapan kelas berikutnya dimulai?",
+      "umum": "Halo Mandarich Online, saya ingin bertanya tentang kelas online."
+    }
+  },
+  "programs": [
+    {
+      "slug": "basic-mandarin",
+      "name": "Basic Mandarin",
+      "biaya": "Rp649.000",
+      "jumlahPertemuan": 16,
+      "durasi": "60 menit",
+      "jadwal": "Senin–Kamis, 19.00 atau 20.00 WIB",
+      "syaratMasuk": "Tidak ada",
+      "pihakPemasti": "Admin",
+      "photo": "asset/04 Siswa/program-basic.webp",
+      "alt": "",
+      "silabus": null
+    },
+    {
+      "slug": "hsk-1",
+      "name": "HSK 1",
+      "biaya": "Rp649.000",
+      "jumlahPertemuan": 16,
+      "durasi": "60 menit",
+      "jadwal": "Senin–Kamis, 19.00 atau 20.00 WIB",
+      "syaratMasuk": "Bukti pernah belajar atau sertifikat",
+      "pihakPemasti": "Admin",
+      "photo": "asset/04 Siswa/program-hsk-1.webp",
+      "alt": "",
+      "silabus": "perlu diisi"
+    },
+    {
+      "slug": "hsk-2",
+      "name": "HSK 2",
+      "biaya": "Rp749.000",
+      "jumlahPertemuan": 20,
+      "durasi": "60 menit",
+      "jadwal": "Senin–Jumat, 19.00 atau 20.00 WIB",
+      "syaratMasuk": "Placement test (live atau lewat telepon)",
+      "pihakPemasti": "Laoshi",
+      "photo": "asset/04 Siswa/program-hsk-2.webp",
+      "alt": "",
+      "silabus": null
+    }
+  ],
+  "laoshi": [
+    {
+      "slug": "agung",
+      "name": "Laoshi Agung",
+      "universitas": "Zhejiang Chinese Medical University",
+      "lamaMengajar": "5 tahun mengajar",
+      "kelasDiajar": "perlu diisi",
+      "levelHsk": "perlu diisi",
+      "jurusan": "perlu diisi",
+      "photo": "asset/03 Laoshi/laoshi-agung.webp",
+      "video": "perlu diisi",
+      "poster": "perlu diisi",
+      "subtitle": "perlu diisi"
+    },
+    {
+      "slug": "ida",
+      "name": "Laoshi Ida",
+      "universitas": "Universitas Bosowa",
+      "lamaMengajar": "3 tahun mengajar",
+      "kelasDiajar": "perlu diisi",
+      "levelHsk": "perlu diisi",
+      "jurusan": "perlu diisi",
+      "photo": "asset/03 Laoshi/laoshi-ida.webp",
+      "video": "perlu diisi",
+      "poster": "perlu diisi",
+      "subtitle": "perlu diisi"
+    },
+    {
+      "slug": "wafi",
+      "name": "Laoshi Wafi",
+      "universitas": "perlu diisi",
+      "lamaMengajar": "2 tahun mengajar",
+      "kelasDiajar": "perlu diisi",
+      "levelHsk": "perlu diisi",
+      "jurusan": "perlu diisi",
+      "photo": "asset/03 Laoshi/laoshi-wafi.webp",
+      "video": "perlu diisi",
+      "poster": "perlu diisi",
+      "subtitle": "perlu diisi"
+    }
+  ],
+  "analytics": {
+    "enabled": false,
+    "events": [
+      "pilih_kelas",
+      "klik_whatsapp",
+      "buka_profil_laoshi",
+      "klik_mandarich_id"
+    ]
+  }
+}

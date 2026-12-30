@@ -1,0 +1,2673 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <!-- ACUAN TAMPILAN Beranda, bukan kode produksi. Gambar diambil dari folder asset. Tautan halaman mengikuti Panduan Web Developer bagian 2. -->
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta charset="utf-8" />
+    <title>Beranda Mandarich Online</title>
+      <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;700&display=swap"
+        rel="stylesheet"
+      />
+      
+      <link rel="stylesheet" href="mandarich-online.css" />
+  </head>
+  <body>
+    <template id="T"></template>
+      <div
+        style="
+          font-family: &quot;Plus Jakarta Sans&quot;, sans-serif;
+          color: #44536a;
+          background: #ffffff;
+          font-size: 17px;
+          line-height: 1.6;
+        "
+      >
+        <header style="border-bottom: 1px solid #e3e9f1; background: #ffffff">
+          <div
+            class="bar"
+            style="
+              max-width: 1160px;
+              margin: 0 auto;
+              padding: 16px 24px;
+              display: flex;
+              flex-wrap: wrap;
+              align-items: center;
+              gap: 12px 28px;
+            "
+          >
+            <img
+              src="asset/01%20Logo/logo-mandarich-online-navy.svg"
+              alt="Mandarich Chinese School"
+              style="width: 160px; height: 40px; display: block"
+            /><span
+              style="
+                font-size: 14px;
+                font-weight: 700;
+                color: #2f6db5;
+                background: #eaf1fa;
+                border-radius: 6px;
+                padding: 3px 9px;
+                margin-left: -14px;
+                margin-right: auto;
+              "
+              >Online</span
+            >
+            <nav
+              class="menu-utama"
+              aria-label="Menu utama"
+              style="
+                display: flex;
+                flex-wrap: wrap;
+                gap: 6px 26px;
+                font-size: 16px;
+                font-weight: 500;
+              "
+            >
+              <a href="#laoshi" style="color: #13294b; text-decoration: none"
+                >Laoshi</a
+              ><a href="#target" style="color: #13294b; text-decoration: none"
+                >Target belajar</a
+              ><a href="#program" style="color: #13294b; text-decoration: none"
+                >Program</a
+              ><a href="#tanya" style="color: #13294b; text-decoration: none"
+                >Tanya jawab</a
+              >
+            </nav>
+            <a
+              href="https://wa.me/6281234569417?text=Halo%20Mandarich%20Online%2C%20saya%20ingin%20bertanya%20tentang%20kelas%20online."
+              style="
+                background: #13294b;
+                color: #ffffff;
+                font-size: 16px;
+                font-weight: 600;
+                text-decoration: none;
+                border-radius: 10px;
+                padding: 11px 20px;
+              "
+              >Tanya admin</a
+            >
+          </div>
+        </header>
+
+        <section style="background: #f4f7fb">
+          <div
+            style="
+              max-width: 1160px;
+              margin: 0 auto;
+              padding: clamp(40px, 6vw, 72px) 24px clamp(56px, 7vw, 88px);
+              display: flex;
+              flex-wrap: wrap;
+              align-items: center;
+              gap: 48px 56px;
+            "
+          >
+            <div style="flex: 1 1 420px">
+              <h1
+                style="
+                  margin: 0;
+                  color: #13294b;
+                  font-size: clamp(36px, 4.7vw, 56px);
+                  line-height: 1.14;
+                  letter-spacing: -0.025em;
+                  font-weight: 700;
+                  text-wrap: balance;
+                "
+              >
+                Mulai Mandarin dengan benar bersama laoshi
+              </h1>
+              <p style="margin: 22px 0 30px; font-size: 19px; max-width: 32em">
+                Kelas live lewat VooV,
+                <b style="color: #13294b">semi private, maksimal 6 orang</b>.
+                Materinya mengikuti New HSK (HSK 3.0), dari pinyin sampai HSK 2.
+              </p>
+              <div
+                class="tombol-hero"
+                style="display: flex; flex-wrap: wrap; gap: 12px"
+              >
+                <a
+                  href="https://wa.me/6281234569417?text=Halo%20Mandarich%20Online%2C%20saya%20ingin%20bertanya%20tentang%20kelas%20online."
+                  style="
+                    background: #ffb81c;
+                    color: #13294b;
+                    font-weight: 700;
+                    text-decoration: none;
+                    border-radius: 12px;
+                    padding: 15px 26px;
+                  "
+                  >Tanya admin</a
+                ><a
+                  href="#program"
+                  style="
+                    background: #ffffff;
+                    color: #13294b;
+                    font-weight: 600;
+                    text-decoration: none;
+                    border: 1px solid #c9d4e3;
+                    border-radius: 12px;
+                    padding: 14px 26px;
+                  "
+                  >Lihat program</a
+                >
+              </div>
+            </div>
+            <div
+              style="
+                flex: 1 1 400px;
+                position: relative;
+                min-height: 470px;
+                max-width: 520px;
+              "
+            >
+              <div
+                style="
+                  position: absolute;
+                  left: 6%;
+                  right: 6%;
+                  bottom: 0;
+                  height: 390px;
+                  background: #2f6db5;
+                  border-radius: 28px;
+                "
+              ></div>
+              <div
+                aria-hidden="true"
+                style="
+                  position: absolute;
+                  right: 14%;
+                  bottom: 66px;
+                  width: 250px;
+                  height: 250px;
+                  border-radius: 50%;
+                  border: 18px solid #ffb81c;
+                  box-sizing: border-box;
+                "
+              ></div>
+              <img
+                src="asset/04%20Siswa/hero-siswa-laptop.webp"
+                alt="Siswa membawa laptop"
+                style="
+                  position: absolute;
+                  left: 50%;
+                  bottom: 0;
+                  height: 465px;
+                  width: auto;
+                  transform: translateX(-50%);
+                  display: block;
+                "
+              />
+              <div
+                style="
+                  position: absolute;
+                  left: 0;
+                  top: 178px;
+                  background: #ffffff;
+                  border-radius: 14px;
+                  box-shadow: 0 10px 28px rgba(19, 41, 75, 0.14);
+                  padding: 13px 17px;
+                  line-height: 1.35;
+                "
+              >
+                <b style="color: #13294b; font-size: 16px">Live di VooV</b
+                ><br /><span style="font-size: 15px">19.00 atau 20.00 WIB</span>
+              </div>
+              <div
+                style="
+                  position: absolute;
+                  right: 0;
+                  bottom: 42px;
+                  background: #ffffff;
+                  border-radius: 14px;
+                  box-shadow: 0 10px 28px rgba(19, 41, 75, 0.14);
+                  padding: 13px 17px;
+                  display: flex;
+                  align-items: center;
+                  gap: 14px;
+                  line-height: 1.35;
+                "
+              >
+                <svg
+                  width="50"
+                  height="36"
+                  viewBox="0 0 50 36"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M3 12C14 16 18 32 26 32C35 32 41 15 47 4"
+                    stroke="#FFB81C"
+                    stroke-width="5"
+                    stroke-linecap="round"
+                  /></svg
+                ><span
+                  ><b style="color: #13294b; font-size: 16px">mǎ, nada 3</b
+                  ><br /><span style="font-size: 15px"
+                    >Dikoreksi laoshi</span
+                  ></span
+                >
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section
+          style="max-width: 1160px; margin: 0 auto; padding: 0 24px"
+          aria-label="Tiga alasan memilih Mandarich Online"
+        >
+          <div
+            style="
+              background: #13294b;
+              color: #d3deec;
+              border-radius: 20px;
+              margin-top: -40px;
+              position: relative;
+              padding: clamp(26px, 3vw, 38px) clamp(22px, 3.4vw, 44px);
+              display: grid;
+              grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+              gap: 26px 44px;
+              font-size: 17px;
+              line-height: 1.5;
+            "
+          >
+            <div>
+              <b
+                style="
+                  display: block;
+                  color: #ffb81c;
+                  font-size: clamp(25px, 2.7vw, 34px);
+                  line-height: 1.2;
+                  letter-spacing: -0.02em;
+                  font-weight: 700;
+                  margin-bottom: 8px;
+                "
+                >Tiga laoshi</b
+              >Berpengalaman mengajar 2 sampai 5 tahun, dengan profil yang bisa
+              kamu lihat di bawah.
+            </div>
+            <div>
+              <b
+                style="
+                  display: block;
+                  color: #ffb81c;
+                  font-size: clamp(25px, 2.7vw, 34px);
+                  line-height: 1.2;
+                  letter-spacing: -0.02em;
+                  font-weight: 700;
+                  margin-bottom: 8px;
+                "
+                >Maksimal 6 siswa</b
+              >Kelas semi private, sehingga pelafalan setiap siswa dikoreksi
+              langsung.
+            </div>
+            <div>
+              <b
+                style="
+                  display: block;
+                  color: #ffb81c;
+                  font-size: clamp(25px, 2.7vw, 34px);
+                  line-height: 1.2;
+                  letter-spacing: -0.02em;
+                  font-weight: 700;
+                  margin-bottom: 8px;
+                "
+                >Biaya transparan</b
+              >Rp649.000 untuk Basic dan HSK 1, Rp749.000 untuk HSK 2. Modul dan
+              buku latihan sudah termasuk.
+            </div>
+          </div>
+        </section>
+        <section
+          id="laoshi"
+          style="
+            max-width: 1160px;
+            margin: 0 auto;
+            padding: clamp(48px, 8vw, 104px) 24px;
+          "
+        >
+          <h2
+            style="
+              margin: 0;
+              color: #13294b;
+              font-size: clamp(28px, 3.3vw, 40px);
+              line-height: 1.2;
+              letter-spacing: -0.02em;
+              font-weight: 700;
+            "
+          >
+            Kenali laoshi sebelum kamu mendaftar
+          </h2>
+          <p style="margin: 14px 0 36px; font-size: 18px; max-width: 38em">
+            Mereka yang mengajar dan mengoreksi pelafalanmu di setiap pertemuan.
+          </p>
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(
+                auto-fit,
+                minmax(min(100%, 300px), 1fr)
+              );
+              gap: 20px 24px;
+              align-items: start;
+            "
+          >
+            <article
+              class="kartu-laoshi"
+              style="
+                background: #ffffff;
+                border: 1px solid #e0e7f0;
+                border-radius: 18px;
+                overflow: hidden;
+              "
+            >
+              <img
+                class="foto-laoshi"
+                src="asset/03%20Laoshi/laoshi-agung.webp"
+                alt="Laoshi Agung"
+                style="
+                  width: 100%;
+                  height: 330px;
+                  object-fit: cover;
+                  object-position: 50% 0;
+                  display: block;
+                "
+              />
+              <div
+                class="isi-laoshi"
+                style="
+                  padding: 26px 26px 22px;
+                  display: flex;
+                  flex-direction: column;
+                  align-items: flex-start;
+                  justify-content: center;
+                "
+              >
+                <span
+                  class="nama-laoshi"
+                  style="font-size: 17px; line-height: 1.4"
+                  >Laoshi Agung</span
+                ><b
+                  class="kampus-laoshi"
+                  style="
+                    display: block;
+                    color: #13294b;
+                    font-size: 24px;
+                    line-height: 1.22;
+                    letter-spacing: -0.015em;
+                    font-weight: 800;
+                    margin: 4px 0 10px;
+                    min-height: 2.44em;
+                  "
+                  >Zhejiang Chinese Medical University</b
+                ><b
+                  class="tahun-laoshi"
+                  style="
+                    display: block;
+                    color: #13294b;
+                    font-size: 21px;
+                    line-height: 1.3;
+                    font-weight: 800;
+                  "
+                  >5 tahun mengajar</b
+                ><button
+                  onClick="{{ agung.klik }}"
+                  aria-expanded="{{ agung.terbuka }}"
+                  style="
+                    font: inherit;
+                    font-size: 16px;
+                    font-weight: 600;
+                    color: #2f6db5;
+                    background: none;
+                    border: 0;
+                    padding: 12px 0 0;
+                    min-height: 44px;
+                    cursor: pointer;
+                    text-align: left;
+                  "
+                >
+                  {{ agung.teks }}
+                </button>
+              </div>
+              <sc-if
+                value="{{ agung.terbuka }}"
+                hint-placeholder-val="{{ false }}"
+                ><div style="grid-column: 1 / -1; padding: 4px 24px 14px">
+                  <div
+                    style="
+                      display: grid;
+                      grid-template-columns: 110px minmax(0, 1fr);
+                      gap: 12px;
+                      padding: 10px 0;
+                      border-top: 1px solid #e3e9f1;
+                      font-size: 16px;
+                      line-height: 1.45;
+                    "
+                  >
+                    <span>Jurusan</span
+                    ><span style="color: #13294b"
+                      ><span
+                        style="
+                          color: #7a4b00;
+                          background: #fff4d9;
+                          border: 1px dashed #c98f1b;
+                          border-radius: 6px;
+                          padding: 1px 9px;
+                          font-size: 15px;
+                        "
+                        >perlu diisi</span
+                      ></span
+                    >
+                  </div>
+                  <div
+                    style="
+                      display: grid;
+                      grid-template-columns: 110px minmax(0, 1fr);
+                      gap: 12px;
+                      padding: 10px 0;
+                      border-top: 1px solid #e3e9f1;
+                      font-size: 16px;
+                      line-height: 1.45;
+                    "
+                  >
+                    <span>Level HSK</span
+                    ><span style="color: #13294b"
+                      ><span
+                        style="
+                          color: #7a4b00;
+                          background: #fff4d9;
+                          border: 1px dashed #c98f1b;
+                          border-radius: 6px;
+                          padding: 1px 9px;
+                          font-size: 15px;
+                        "
+                        >perlu diisi</span
+                      ></span
+                    >
+                  </div>
+                  <div
+                    style="
+                      display: grid;
+                      grid-template-columns: 110px minmax(0, 1fr);
+                      gap: 12px;
+                      padding: 10px 0;
+                      border-top: 1px solid #e3e9f1;
+                      font-size: 16px;
+                      line-height: 1.45;
+                    "
+                  >
+                    <span>Kelas</span
+                    ><span style="color: #13294b"
+                      ><span
+                        style="
+                          color: #7a4b00;
+                          background: #fff4d9;
+                          border: 1px dashed #c98f1b;
+                          border-radius: 6px;
+                          padding: 1px 9px;
+                          font-size: 15px;
+                        "
+                        >perlu diisi</span
+                      ></span
+                    >
+                  </div>
+                  <div
+                    style="
+                      display: grid;
+                      grid-template-columns: 110px minmax(0, 1fr);
+                      gap: 12px;
+                      padding: 10px 0;
+                      border-top: 1px solid #e3e9f1;
+                      font-size: 16px;
+                      line-height: 1.45;
+                    "
+                  >
+                    <span>Video</span
+                    ><span style="color: #13294b"
+                      ><span
+                        style="
+                          color: #7a4b00;
+                          background: #fff4d9;
+                          border: 1px dashed #c98f1b;
+                          border-radius: 6px;
+                          padding: 1px 9px;
+                          font-size: 15px;
+                        "
+                        >perlu diisi</span
+                      ></span
+                    >
+                  </div>
+                </div></sc-if
+              >
+            </article>
+            <article
+              class="kartu-laoshi"
+              style="
+                background: #ffffff;
+                border: 1px solid #e0e7f0;
+                border-radius: 18px;
+                overflow: hidden;
+              "
+            >
+              <img
+                class="foto-laoshi"
+                src="asset/03%20Laoshi/laoshi-ida.webp"
+                alt="Laoshi Ida"
+                style="
+                  width: 100%;
+                  height: 330px;
+                  object-fit: cover;
+                  object-position: 50% 0;
+                  display: block;
+                "
+              />
+              <div
+                class="isi-laoshi"
+                style="
+                  padding: 26px 26px 22px;
+                  display: flex;
+                  flex-direction: column;
+                  align-items: flex-start;
+                  justify-content: center;
+                "
+              >
+                <span
+                  class="nama-laoshi"
+                  style="font-size: 17px; line-height: 1.4"
+                  >Laoshi Ida</span
+                ><b
+                  class="kampus-laoshi"
+                  style="
+                    display: block;
+                    color: #13294b;
+                    font-size: 24px;
+                    line-height: 1.22;
+                    letter-spacing: -0.015em;
+                    font-weight: 800;
+                    margin: 4px 0 10px;
+                    min-height: 2.44em;
+                  "
+                  >Universitas Bosowa</b
+                ><b
+                  class="tahun-laoshi"
+                  style="
+                    display: block;
+                    color: #13294b;
+                    font-size: 21px;
+                    line-height: 1.3;
+                    font-weight: 800;
+                  "
+                  >3 tahun mengajar</b
+                ><button
+                  onClick="{{ ida.klik }}"
+                  aria-expanded="{{ ida.terbuka }}"
+                  style="
+                    font: inherit;
+                    font-size: 16px;
+                    font-weight: 600;
+                    color: #2f6db5;
+                    background: none;
+                    border: 0;
+                    padding: 12px 0 0;
+                    min-height: 44px;
+                    cursor: pointer;
+                    text-align: left;
+                  "
+                >
+                  {{ ida.teks }}
+                </button>
+              </div>
+              <sc-if
+                value="{{ ida.terbuka }}"
+                hint-placeholder-val="{{ false }}"
+                ><div style="grid-column: 1 / -1; padding: 4px 24px 14px">
+                  <div
+                    style="
+                      display: grid;
+                      grid-template-columns: 110px minmax(0, 1fr);
+                      gap: 12px;
+                      padding: 10px 0;
+                      border-top: 1px solid #e3e9f1;
+                      font-size: 16px;
+                      line-height: 1.45;
+                    "
+                  >
+                    <span>Jurusan</span
+                    ><span style="color: #13294b"
+                      >Bahasa Mandarin Komunikasi Bisnis</span
+                    >
+                  </div>
+                  <div
+                    style="
+                      display: grid;
+                      grid-template-columns: 110px minmax(0, 1fr);
+                      gap: 12px;
+                      padding: 10px 0;
+                      border-top: 1px solid #e3e9f1;
+                      font-size: 16px;
+                      line-height: 1.45;
+                    "
+                  >
+                    <span>Level HSK</span
+                    ><span style="color: #13294b"
+                      ><span
+                        style="
+                          color: #7a4b00;
+                          background: #fff4d9;
+                          border: 1px dashed #c98f1b;
+                          border-radius: 6px;
+                          padding: 1px 9px;
+                          font-size: 15px;
+                        "
+                        >perlu diisi</span
+                      ></span
+                    >
+                  </div>
+                  <div
+                    style="
+                      display: grid;
+                      grid-template-columns: 110px minmax(0, 1fr);
+                      gap: 12px;
+                      padding: 10px 0;
+                      border-top: 1px solid #e3e9f1;
+                      font-size: 16px;
+                      line-height: 1.45;
+                    "
+                  >
+                    <span>Kelas</span
+                    ><span style="color: #13294b"
+                      ><span
+                        style="
+                          color: #7a4b00;
+                          background: #fff4d9;
+                          border: 1px dashed #c98f1b;
+                          border-radius: 6px;
+                          padding: 1px 9px;
+                          font-size: 15px;
+                        "
+                        >perlu diisi</span
+                      ></span
+                    >
+                  </div>
+                  <div
+                    style="
+                      display: grid;
+                      grid-template-columns: 110px minmax(0, 1fr);
+                      gap: 12px;
+                      padding: 10px 0;
+                      border-top: 1px solid #e3e9f1;
+                      font-size: 16px;
+                      line-height: 1.45;
+                    "
+                  >
+                    <span>Video</span
+                    ><span style="color: #13294b"
+                      ><span
+                        style="
+                          color: #7a4b00;
+                          background: #fff4d9;
+                          border: 1px dashed #c98f1b;
+                          border-radius: 6px;
+                          padding: 1px 9px;
+                          font-size: 15px;
+                        "
+                        >perlu diisi</span
+                      ></span
+                    >
+                  </div>
+                </div></sc-if
+              >
+            </article>
+            <article
+              class="kartu-laoshi"
+              style="
+                background: #ffffff;
+                border: 1px solid #e0e7f0;
+                border-radius: 18px;
+                overflow: hidden;
+              "
+            >
+              <img
+                class="foto-laoshi"
+                src="asset/03%20Laoshi/laoshi-wafi.webp"
+                alt="Laoshi Wafi"
+                style="
+                  width: 100%;
+                  height: 330px;
+                  object-fit: cover;
+                  object-position: 50% 0;
+                  display: block;
+                "
+              />
+              <div
+                class="isi-laoshi"
+                style="
+                  padding: 26px 26px 22px;
+                  display: flex;
+                  flex-direction: column;
+                  align-items: flex-start;
+                  justify-content: center;
+                "
+              >
+                <span
+                  class="nama-laoshi"
+                  style="font-size: 17px; line-height: 1.4"
+                  >Laoshi Wafi</span
+                ><b
+                  class="kampus-laoshi"
+                  style="
+                    display: block;
+                    color: #13294b;
+                    font-size: 24px;
+                    line-height: 1.22;
+                    letter-spacing: -0.015em;
+                    font-weight: 800;
+                    margin: 4px 0 10px;
+                    min-height: 2.44em;
+                  "
+                  >Wuyi University</b
+                ><b
+                  class="tahun-laoshi"
+                  style="
+                    display: block;
+                    color: #13294b;
+                    font-size: 21px;
+                    line-height: 1.3;
+                    font-weight: 800;
+                  "
+                  >2 tahun mengajar</b
+                ><button
+                  onClick="{{ wafi.klik }}"
+                  aria-expanded="{{ wafi.terbuka }}"
+                  style="
+                    font: inherit;
+                    font-size: 16px;
+                    font-weight: 600;
+                    color: #2f6db5;
+                    background: none;
+                    border: 0;
+                    padding: 12px 0 0;
+                    min-height: 44px;
+                    cursor: pointer;
+                    text-align: left;
+                  "
+                >
+                  {{ wafi.teks }}
+                </button>
+              </div>
+              <sc-if
+                value="{{ wafi.terbuka }}"
+                hint-placeholder-val="{{ false }}"
+                ><div style="grid-column: 1 / -1; padding: 4px 24px 14px">
+                  <div
+                    style="
+                      display: grid;
+                      grid-template-columns: 110px minmax(0, 1fr);
+                      gap: 12px;
+                      padding: 10px 0;
+                      border-top: 1px solid #e3e9f1;
+                      font-size: 16px;
+                      line-height: 1.45;
+                    "
+                  >
+                    <span>Jurusan</span
+                    ><span style="color: #13294b"
+                      >Sastra Mandarin dan Bisnis</span
+                    >
+                  </div>
+                  <div
+                    style="
+                      display: grid;
+                      grid-template-columns: 110px minmax(0, 1fr);
+                      gap: 12px;
+                      padding: 10px 0;
+                      border-top: 1px solid #e3e9f1;
+                      font-size: 16px;
+                      line-height: 1.45;
+                    "
+                  >
+                    <span>Level HSK</span
+                    ><span style="color: #13294b"
+                      ><span
+                        style="
+                          color: #7a4b00;
+                          background: #fff4d9;
+                          border: 1px dashed #c98f1b;
+                          border-radius: 6px;
+                          padding: 1px 9px;
+                          font-size: 15px;
+                        "
+                        >perlu diisi</span
+                      ></span
+                    >
+                  </div>
+                  <div
+                    style="
+                      display: grid;
+                      grid-template-columns: 110px minmax(0, 1fr);
+                      gap: 12px;
+                      padding: 10px 0;
+                      border-top: 1px solid #e3e9f1;
+                      font-size: 16px;
+                      line-height: 1.45;
+                    "
+                  >
+                    <span>Kelas</span
+                    ><span style="color: #13294b"
+                      ><span
+                        style="
+                          color: #7a4b00;
+                          background: #fff4d9;
+                          border: 1px dashed #c98f1b;
+                          border-radius: 6px;
+                          padding: 1px 9px;
+                          font-size: 15px;
+                        "
+                        >perlu diisi</span
+                      ></span
+                    >
+                  </div>
+                  <div
+                    style="
+                      display: grid;
+                      grid-template-columns: 110px minmax(0, 1fr);
+                      gap: 12px;
+                      padding: 10px 0;
+                      border-top: 1px solid #e3e9f1;
+                      font-size: 16px;
+                      line-height: 1.45;
+                    "
+                  >
+                    <span>Video</span
+                    ><span style="color: #13294b"
+                      ><span
+                        style="
+                          color: #7a4b00;
+                          background: #fff4d9;
+                          border: 1px dashed #c98f1b;
+                          border-radius: 6px;
+                          padding: 1px 9px;
+                          font-size: 15px;
+                        "
+                        >perlu diisi</span
+                      ></span
+                    >
+                  </div>
+                </div></sc-if
+              >
+            </article>
+          </div>
+        </section>
+        <section id="target" style="background: #f4f7fb">
+          <div
+            style="
+              max-width: 1160px;
+              margin: 0 auto;
+              padding: clamp(48px, 8vw, 104px) 24px;
+            "
+          >
+            <h2
+              style="
+                margin: 0;
+                color: #13294b;
+                font-size: clamp(28px, 3.3vw, 40px);
+                line-height: 1.2;
+                letter-spacing: -0.02em;
+                font-weight: 700;
+              "
+            >
+              Apa yang kamu dapat setelah program selesai
+            </h2>
+            <p style="margin: 14px 0 28px; font-size: 18px; max-width: 38em">
+              Pilih program untuk melihat target kemampuan dan isi paketnya.
+            </p>
+            <div
+              role="group"
+              aria-label="Pilih program"
+              style="display: flex; gap: 8px; margin-bottom: 20px"
+            >
+              <button
+                class="tab-hasil"
+                type="button"
+                data-program-index="0"
+                aria-pressed="true"
+                style="font: inherit; font-weight: 700; color: #ffffff; background: #2F6DB5; border: 1px solid #2F6DB5; border-radius: 12px; padding: 12px 22px; cursor: pointer"
+              >
+                Basic
+              </button>
+              <button
+                class="tab-hasil"
+                type="button"
+                data-program-index="1"
+                aria-pressed="false"
+                style="font: inherit; font-weight: 700; color: #13294B; background: #ffffff; border: 1px solid #C9D4E3; border-radius: 12px; padding: 12px 22px; cursor: pointer"
+              >
+                HSK 1
+              </button>
+              <button
+                class="tab-hasil"
+                type="button"
+                data-program-index="2"
+                aria-pressed="false"
+                style="font: inherit; font-weight: 700; color: #13294B; background: #ffffff; border: 1px solid #C9D4E3; border-radius: 12px; padding: 12px 22px; cursor: pointer"
+              >
+                HSK 2
+              </button>
+            </div>
+            <div
+              class="panel-hasil"
+              aria-live="polite"
+              style="
+                border-radius: 20px;
+                overflow: hidden;
+                border: 1px solid #dce4ee;
+              "
+            >
+              <div
+                style="background: #ffffff; padding: clamp(24px, 3.4vw, 42px)"
+              >
+                <h3
+                  data-panel-title
+                  style="
+                    margin: 0 0 20px;
+                    color: #13294b;
+                    font-size: clamp(21px, 2.1vw, 26px);
+                    line-height: 1.3;
+                    font-weight: 700;
+                  "
+                >
+                  Target kemampuan setelah Basic Mandarin
+                </h3>
+                <ul
+                  style="
+                    list-style: none;
+                    margin: 0;
+                    padding: 0;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 14px;
+                  "
+                >
+                  <li style="display: flex; gap: 12px; color: #13294b">
+                      <svg
+                        width="22"
+                        height="22"
+                        viewBox="0 0 22 22"
+                        fill="none"
+                        aria-hidden="true"
+                        style="flex: none; margin-top: 3px"
+                      >
+                        <path
+                          d="M4 11.5l4.6 4.6L18 6.5"
+                          stroke="#2F6DB5"
+                          stroke-width="2.6"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        /></svg
+                      ><span>Membaca pinyin dan membedakan empat nada</span>
+                    </li>
+                    <li style="display: flex; gap: 12px; color: #13294b">
+                      <svg
+                        width="22"
+                        height="22"
+                        viewBox="0 0 22 22"
+                        fill="none"
+                        aria-hidden="true"
+                        style="flex: none; margin-top: 3px"
+                      >
+                        <path
+                          d="M4 11.5l4.6 4.6L18 6.5"
+                          stroke="#2F6DB5"
+                          stroke-width="2.6"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        /></svg
+                      ><span>Mengucapkan bunyi dasar Mandarin dengan benar</span>
+                    </li>
+                    <li style="display: flex; gap: 12px; color: #13294b">
+                      <svg
+                        width="22"
+                        height="22"
+                        viewBox="0 0 22 22"
+                        fill="none"
+                        aria-hidden="true"
+                        style="flex: none; margin-top: 3px"
+                      >
+                        <path
+                          d="M4 11.5l4.6 4.6L18 6.5"
+                          stroke="#2F6DB5"
+                          stroke-width="2.6"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        /></svg
+                      ><span>Menyapa, memperkenalkan diri, dan melakukan percakapan dasar</span>
+                    </li>
+                </ul>
+                <p
+                  data-panel-next
+                  style="
+                    margin: 22px 0 0;
+                    padding-top: 18px;
+                    border-top: 1px solid #e3e9f1;
+                    font-size: 16px;
+                  "
+                >
+                  <b style="color: #13294b">Langkah berikutnya:</b> masuk ke HSK 1 dengan fondasi yang rapi.
+                </p>
+              </div>
+              <div
+                style="
+                  background: #13294b;
+                  color: #d3deec;
+                  padding: clamp(24px, 3.4vw, 42px);
+                "
+              >
+                <h3
+                  style="
+                    margin: 0 0 20px;
+                    color: #ffffff;
+                    font-size: 21px;
+                    line-height: 1.3;
+                    font-weight: 700;
+                  "
+                >
+                  Termasuk dalam biaya
+                </h3>
+                <ul
+                  style="
+                    list-style: none;
+                    margin: 0;
+                    padding: 0;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 12px;
+                  "
+                >
+                  <li style="display: flex; gap: 12px">
+                      <svg
+                        width="22"
+                        height="22"
+                        viewBox="0 0 22 22"
+                        fill="none"
+                        aria-hidden="true"
+                        style="flex: none; margin-top: 3px"
+                      >
+                        <path
+                          d="M4 11.5l4.6 4.6L18 6.5"
+                          stroke="#FFB81C"
+                          stroke-width="2.6"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        /></svg
+                      ><span>16 jam kelas live bersama laoshi</span>
+                    </li>
+                    <li style="display: flex; gap: 12px">
+                      <svg
+                        width="22"
+                        height="22"
+                        viewBox="0 0 22 22"
+                        fill="none"
+                        aria-hidden="true"
+                        style="flex: none; margin-top: 3px"
+                      >
+                        <path
+                          d="M4 11.5l4.6 4.6L18 6.5"
+                          stroke="#FFB81C"
+                          stroke-width="2.6"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        /></svg
+                      ><span>Kelas semi private, maksimal 6 orang</span>
+                    </li>
+                    <li style="display: flex; gap: 12px">
+                      <svg
+                        width="22"
+                        height="22"
+                        viewBox="0 0 22 22"
+                        fill="none"
+                        aria-hidden="true"
+                        style="flex: none; margin-top: 3px"
+                      >
+                        <path
+                          d="M4 11.5l4.6 4.6L18 6.5"
+                          stroke="#FFB81C"
+                          stroke-width="2.6"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        /></svg
+                      ><span>Koreksi pelafalan di setiap pertemuan</span>
+                    </li>
+                    <li style="display: flex; gap: 12px">
+                      <svg
+                        width="22"
+                        height="22"
+                        viewBox="0 0 22 22"
+                        fill="none"
+                        aria-hidden="true"
+                        style="flex: none; margin-top: 3px"
+                      >
+                        <path
+                          d="M4 11.5l4.6 4.6L18 6.5"
+                          stroke="#FFB81C"
+                          stroke-width="2.6"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        /></svg
+                      ><span>Modul utama dan buku latihan</span>
+                    </li>
+                    <li style="display: flex; gap: 12px">
+                      <svg
+                        width="22"
+                        height="22"
+                        viewBox="0 0 22 22"
+                        fill="none"
+                        aria-hidden="true"
+                        style="flex: none; margin-top: 3px"
+                      >
+                        <path
+                          d="M4 11.5l4.6 4.6L18 6.5"
+                          stroke="#FFB81C"
+                          stroke-width="2.6"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        /></svg
+                      ><span>Ujian akhir dan e-sertifikat bagi yang lulus</span>
+                    </li>
+                </ul>
+                <div
+                  style="
+                    margin-top: 24px;
+                    padding-top: 20px;
+                    border-top: 1px solid #34496b;
+                  "
+                >
+                  <b
+                    style="
+                      display: block;
+                      color: #ffffff;
+                      font-size: 30px;
+                      line-height: 1.25;
+                      letter-spacing: -0.02em;
+                      font-weight: 700;
+                    "
+                    >Rp649.000</b
+                  >16 pertemuan, Senin–Kamis
+                </div>
+              </div>
+            </div>
+            <p style="margin: 16px 0 0; font-size: 15px">
+              Ini target belajar setiap program. Kemajuan tiap orang berbeda,
+              dan laoshi mendampingi prosesnya di kelas.
+            </p>
+          </div>
+        </section>
+        <section style="background: #ffffff">
+          <div
+            style="
+              max-width: 1160px;
+              margin: 0 auto;
+              padding: clamp(48px, 8vw, 104px) 24px;
+            "
+          >
+            <h2
+              style="
+                margin: 0;
+                color: #13294b;
+                font-size: clamp(28px, 3.3vw, 40px);
+                line-height: 1.2;
+                letter-spacing: -0.02em;
+                font-weight: 700;
+                max-width: 24em;
+              "
+            >
+              Kelas kecil, setiap siswa mendapat giliran bicara
+            </h2>
+            <p style="margin: 14px 0 34px; font-size: 18px; max-width: 38em">
+              Semi private berada di antara kelas besar dan les privat.
+            </p>
+            <div
+              role="table"
+              aria-label="Perbandingan kelas besar, semi private, dan privat"
+              style="font-size: 16px; line-height: 1.45"
+            >
+              <div role="row" class="baris-banding">
+                <span
+                  role="columnheader"
+                  class="label-banding sudut-banding"
+                ></span
+                ><b role="columnheader" style="color: #13294b; padding: 14px"
+                  >Kelas besar</b
+                ><b
+                  role="columnheader"
+                  style="
+                    background: #13294b;
+                    color: #ffb81c;
+                    padding: 14px;
+                    border-radius: 14px 14px 0 0;
+                  "
+                  >Semi private</b
+                ><b role="columnheader" style="color: #13294b; padding: 14px"
+                  >Privat</b
+                >
+              </div>
+              <div role="row" class="baris-banding">
+                <span
+                  role="rowheader"
+                  class="label-banding"
+                  style="
+                    border-top: 1px solid #dce4ee;
+                    padding: 15px 14px;
+                    font-weight: 600;
+                    color: #13294b;
+                  "
+                  >Jumlah siswa</span
+                ><span
+                  role="cell"
+                  style="border-top: 1px solid #dce4ee; padding: 15px 14px"
+                  >Belasan orang atau lebih</span
+                ><span
+                  role="cell"
+                  style="
+                    background: #13294b;
+                    color: #ffffff;
+                    font-weight: 600;
+                    border-top: 1px solid #34496b;
+                    padding: 15px 14px;
+                  "
+                  >Maksimal 6 orang</span
+                ><span
+                  role="cell"
+                  style="border-top: 1px solid #dce4ee; padding: 15px 14px"
+                  >1 orang</span
+                >
+              </div>
+              <div role="row" class="baris-banding">
+                <span
+                  role="rowheader"
+                  class="label-banding"
+                  style="
+                    border-top: 1px solid #dce4ee;
+                    padding: 15px 14px;
+                    font-weight: 600;
+                    color: #13294b;
+                  "
+                  >Giliran bicara</span
+                ><span
+                  role="cell"
+                  style="border-top: 1px solid #dce4ee; padding: 15px 14px"
+                  >Belum tentu setiap pertemuan</span
+                ><span
+                  role="cell"
+                  style="
+                    background: #13294b;
+                    color: #ffffff;
+                    font-weight: 600;
+                    border-top: 1px solid #34496b;
+                    padding: 15px 14px;
+                  "
+                  >Setiap siswa, setiap pertemuan</span
+                ><span
+                  role="cell"
+                  style="border-top: 1px solid #dce4ee; padding: 15px 14px"
+                  >Sepanjang kelas</span
+                >
+              </div>
+              <div role="row" class="baris-banding">
+                <span
+                  role="rowheader"
+                  class="label-banding"
+                  style="
+                    border-top: 1px solid #dce4ee;
+                    padding: 15px 14px;
+                    font-weight: 600;
+                    color: #13294b;
+                  "
+                  >Teman latihan</span
+                ><span
+                  role="cell"
+                  style="border-top: 1px solid #dce4ee; padding: 15px 14px"
+                  >Banyak</span
+                ><span
+                  role="cell"
+                  style="
+                    background: #13294b;
+                    color: #ffffff;
+                    font-weight: 600;
+                    border-top: 1px solid #34496b;
+                    padding: 15px 14px;
+                  "
+                  >Sampai 5 orang</span
+                ><span
+                  role="cell"
+                  style="border-top: 1px solid #dce4ee; padding: 15px 14px"
+                  >Tidak ada</span
+                >
+              </div>
+              <div role="row" class="baris-banding">
+                <span
+                  role="rowheader"
+                  class="label-banding"
+                  style="
+                    border-top: 1px solid #dce4ee;
+                    padding: 15px 14px;
+                    font-weight: 600;
+                    color: #13294b;
+                  "
+                  >Biaya</span
+                ><span
+                  role="cell"
+                  style="border-top: 1px solid #dce4ee; padding: 15px 14px"
+                  >Paling ringan</span
+                ><span
+                  role="cell"
+                  style="
+                    background: #13294b;
+                    color: #ffffff;
+                    font-weight: 600;
+                    border-top: 1px solid #34496b;
+                    padding: 15px 14px;
+                    border-radius: 0 0 14px 14px;
+                  "
+                  >Rp649.000–749.000 per level</span
+                ><span
+                  role="cell"
+                  style="border-top: 1px solid #dce4ee; padding: 15px 14px"
+                  >Ditanggung sendiri</span
+                >
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="program" style="background: #f4f7fb">
+          <div
+            style="
+              max-width: 1160px;
+              margin: 0 auto;
+              padding: clamp(48px, 8vw, 104px) 24px;
+            "
+          >
+            <h2
+              style="
+                margin: 0;
+                color: #13294b;
+                font-size: clamp(28px, 3.3vw, 40px);
+                line-height: 1.2;
+                letter-spacing: -0.02em;
+                font-weight: 700;
+              "
+            >
+              Program dan biaya
+            </h2>
+            <p style="margin: 14px 0 40px; font-size: 18px">
+              Setiap paket berisi kelas live, modul utama, buku latihan, dan
+              grup belajar. Setelah lulus ujian, kamu menerima
+              <span style="white-space: nowrap">e-sertifikat</span>.
+            </p>
+            <div
+              style="
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+                gap: 24px;
+              "
+            >
+              <article
+                style="
+                  background: #ffffff;
+                  border: 1px solid #e0e7f0;
+                  border-radius: 18px;
+                  overflow: hidden;
+                  display: flex;
+                  flex-direction: column;
+                "
+              >
+                <div
+                  class="gambar-program"
+                  style="
+                    height: 210px;
+                    background: #cfe0f3;
+                    overflow: hidden;
+                    position: relative;
+                  "
+                >
+                  <img
+                    src="asset/04%20Siswa/program-basic.webp"
+                    alt=""
+                    style="
+                      position: absolute;
+                      left: 50%;
+                      top: 14px;
+                      height: 300px;
+                      width: auto;
+                      transform: translateX(-50%);
+                      display: block;
+                    "
+                  />
+                </div>
+                <div
+                  style="
+                    padding: 24px;
+                    display: flex;
+                    flex-direction: column;
+                    flex: 1;
+                  "
+                >
+                  <span
+                    style="
+                      align-self: flex-start;
+                      font-size: 14px;
+                      font-weight: 600;
+                      color: #1f5291;
+                      background: #eaf1fa;
+                      border-radius: 6px;
+                      padding: 3px 10px;
+                    "
+                    >Pemula</span
+                  >
+                  <h3
+                    style="
+                      margin: 12px 0 8px;
+                      color: #13294b;
+                      font-size: 24px;
+                      line-height: 1.25;
+                      font-weight: 700;
+                    "
+                  >
+                    Basic Mandarin
+                  </h3>
+                  <p style="margin: 0 0 18px">
+                    Pinyin, nada dasar, dan percakapan pertama. Tidak ada syarat
+                    masuk.
+                  </p>
+                  <p
+                    style="
+                      margin: 0 0 20px;
+                      font-size: 16px;
+                      color: #13294b;
+                      font-weight: 500;
+                    "
+                  >
+                    Senin–Kamis, 19.00 atau 20.00 WIB
+                  </p>
+                  <div
+                    style="
+                      margin-top: auto;
+                      border-top: 1px solid #e3e9f1;
+                      padding-top: 18px;
+                      display: flex;
+                      flex-wrap: wrap;
+                      align-items: center;
+                      justify-content: space-between;
+                      gap: 10px;
+                    "
+                  >
+                    <span style="line-height: 1.35; font-size: 15px"
+                      ><b
+                        style="
+                          display: block;
+                          color: #13294b;
+                          font-size: 28px;
+                          letter-spacing: -0.02em;
+                          font-weight: 700;
+                        "
+                        >Rp649.000</b
+                      >16 pertemuan, masing-masing 60 menit</span
+                    ><a
+                      href="#target"
+                      style="
+                        font-weight: 600;
+                        text-decoration: none;
+                        border: 1px solid #c9d4e3;
+                        border-radius: 10px;
+                        padding: 11px 20px;
+                        color: #13294b;
+                        flex: 1 1 100%;
+                        text-align: center;
+                        margin-top: 6px;
+                      "
+                      >Pilih kelas ini</a
+                    >
+                  </div>
+                </div>
+              </article>
+              <article
+                style="
+                  background: #ffffff;
+                  border: 1px solid #e0e7f0;
+                  border-radius: 18px;
+                  overflow: hidden;
+                  display: flex;
+                  flex-direction: column;
+                "
+              >
+                <div
+                  class="gambar-program"
+                  style="height: 210px; background: #ffbe00; overflow: hidden"
+                >
+                  <img
+                    src="asset/04%20Siswa/program-hsk-1.webp"
+                    alt=""
+                    style="
+                      width: 100%;
+                      height: 100%;
+                      object-fit: cover;
+                      object-position: 50% 20%;
+                      display: block;
+                    "
+                  />
+                </div>
+                <div
+                  style="
+                    padding: 24px;
+                    display: flex;
+                    flex-direction: column;
+                    flex: 1;
+                  "
+                >
+                  <span
+                    style="
+                      align-self: flex-start;
+                      font-size: 14px;
+                      font-weight: 600;
+                      color: #1f5291;
+                      background: #eaf1fa;
+                      border-radius: 6px;
+                      padding: 3px 10px;
+                    "
+                    >Sudah punya dasar</span
+                  >
+                  <h3
+                    style="
+                      margin: 12px 0 8px;
+                      color: #13294b;
+                      font-size: 24px;
+                      line-height: 1.25;
+                      font-weight: 700;
+                    "
+                  >
+                    HSK 1
+                  </h3>
+                  <p style="margin: 0 0 18px">
+                    Menguatkan dasar sesuai New HSK. Tunjukkan bukti pernah
+                    belajar.
+                  </p>
+                  <p
+                    style="
+                      margin: 0 0 20px;
+                      font-size: 16px;
+                      color: #13294b;
+                      font-weight: 500;
+                    "
+                  >
+                    Senin–Kamis, 19.00 atau 20.00 WIB
+                  </p>
+                  <div
+                    style="
+                      margin-top: auto;
+                      border-top: 1px solid #e3e9f1;
+                      padding-top: 18px;
+                      display: flex;
+                      flex-wrap: wrap;
+                      align-items: center;
+                      justify-content: space-between;
+                      gap: 10px;
+                    "
+                  >
+                    <span style="line-height: 1.35; font-size: 15px"
+                      ><b
+                        style="
+                          display: block;
+                          color: #13294b;
+                          font-size: 28px;
+                          letter-spacing: -0.02em;
+                          font-weight: 700;
+                        "
+                        >Rp649.000</b
+                      >16 pertemuan, masing-masing 60 menit</span
+                    ><a
+                      href="#target"
+                      style="
+                        font-weight: 600;
+                        text-decoration: none;
+                        border: 1px solid #c9d4e3;
+                        border-radius: 10px;
+                        padding: 11px 20px;
+                        color: #13294b;
+                        flex: 1 1 100%;
+                        text-align: center;
+                        margin-top: 6px;
+                      "
+                      >Pilih kelas ini</a
+                    >
+                  </div>
+                </div>
+              </article>
+              <article
+                style="
+                  background: #ffffff;
+                  border: 1px solid #e0e7f0;
+                  border-radius: 18px;
+                  overflow: hidden;
+                  display: flex;
+                  flex-direction: column;
+                "
+              >
+                <div
+                  class="gambar-program"
+                  style="
+                    height: 210px;
+                    background: #2f6db5;
+                    overflow: hidden;
+                    position: relative;
+                  "
+                >
+                  <img
+                    src="asset/04%20Siswa/program-hsk-2.webp"
+                    alt=""
+                    style="
+                      position: absolute;
+                      left: 50%;
+                      top: 12px;
+                      height: 330px;
+                      width: auto;
+                      transform: translateX(-50%);
+                      display: block;
+                    "
+                  />
+                </div>
+                <div
+                  style="
+                    padding: 24px;
+                    display: flex;
+                    flex-direction: column;
+                    flex: 1;
+                  "
+                >
+                  <span
+                    style="
+                      align-self: flex-start;
+                      font-size: 14px;
+                      font-weight: 600;
+                      color: #1f5291;
+                      background: #eaf1fa;
+                      border-radius: 6px;
+                      padding: 3px 10px;
+                    "
+                    >Sudah menguasai HSK 1</span
+                  >
+                  <h3
+                    style="
+                      margin: 12px 0 8px;
+                      color: #13294b;
+                      font-size: 24px;
+                      line-height: 1.25;
+                      font-weight: 700;
+                    "
+                  >
+                    HSK 2
+                  </h3>
+                  <p style="margin: 0 0 18px">
+                    Tata bahasa lebih luas dan persiapan HSK 2. Placement test
+                    bersama laoshi.
+                  </p>
+                  <p
+                    style="
+                      margin: 0 0 20px;
+                      font-size: 16px;
+                      color: #13294b;
+                      font-weight: 500;
+                    "
+                  >
+                    Senin–Jumat, 19.00 atau 20.00 WIB
+                  </p>
+                  <div
+                    style="
+                      margin-top: auto;
+                      border-top: 1px solid #e3e9f1;
+                      padding-top: 18px;
+                      display: flex;
+                      flex-wrap: wrap;
+                      align-items: center;
+                      justify-content: space-between;
+                      gap: 10px;
+                    "
+                  >
+                    <span style="line-height: 1.35; font-size: 15px"
+                      ><b
+                        style="
+                          display: block;
+                          color: #13294b;
+                          font-size: 28px;
+                          letter-spacing: -0.02em;
+                          font-weight: 700;
+                        "
+                        >Rp749.000</b
+                      >20 pertemuan, masing-masing 60 menit</span
+                    ><a
+                      href="#target"
+                      style="
+                        font-weight: 600;
+                        text-decoration: none;
+                        border: 1px solid #c9d4e3;
+                        border-radius: 10px;
+                        padding: 11px 20px;
+                        color: #13294b;
+                        flex: 1 1 100%;
+                        text-align: center;
+                        margin-top: 6px;
+                      "
+                      >Pilih kelas ini</a
+                    >
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section
+          id="placement"
+          style="
+            max-width: 1160px;
+            margin: 0 auto;
+            padding: clamp(48px, 8vw, 104px) 24px;
+          "
+        >
+          <div
+            style="
+              background: #eaf1fa;
+              border-radius: 24px;
+              display: flex;
+              flex-wrap: wrap;
+              align-items: flex-end;
+              gap: 0 40px;
+              padding: 0 clamp(20px, 4vw, 52px);
+            "
+          >
+            <div style="flex: 999 1 440px; padding: clamp(32px, 4.5vw, 52px) 0">
+              <h2
+                style="
+                  margin: 0;
+                  color: #13294b;
+                  font-size: clamp(26px, 3vw, 36px);
+                  line-height: 1.2;
+                  letter-spacing: -0.02em;
+                  font-weight: 700;
+                "
+              >
+                Placement test langsung bersama laoshi
+              </h2>
+              <p style="margin: 12px 0 24px">
+                Belum yakin masuk kelas mana? Laoshi mendengar langsung
+                pelafalan dan kemampuan bicaramu.
+              </p>
+              <ol
+                style="
+                  list-style: none;
+                  margin: 0 0 26px;
+                  padding: 0;
+                  display: flex;
+                  flex-direction: column;
+                  gap: 16px;
+                "
+              >
+                <li
+                  style="
+                    display: grid;
+                    grid-template-columns: 38px minmax(0, 1fr);
+                    gap: 14px;
+                    align-items: start;
+                  "
+                >
+                  <b
+                    style="
+                      width: 36px;
+                      height: 36px;
+                      border-radius: 50%;
+                      background: #2f6db5;
+                      color: #ffffff;
+                      display: flex;
+                      align-items: center;
+                      justify-content: center;
+                      font-size: 17px;
+                    "
+                    >1</b
+                  ><span
+                    ><b
+                      style="
+                        display: block;
+                        color: #13294b;
+                        font-size: 18px;
+                        line-height: 1.4;
+                      "
+                      >Hubungi admin</b
+                    >Ceritakan pengalaman belajarmu. Admin mengatur jadwal
+                    setelah berkoordinasi dengan laoshi.</span
+                  >
+                </li>
+                <li
+                  style="
+                    display: grid;
+                    grid-template-columns: 38px minmax(0, 1fr);
+                    gap: 14px;
+                    align-items: start;
+                  "
+                >
+                  <b
+                    style="
+                      width: 36px;
+                      height: 36px;
+                      border-radius: 50%;
+                      background: #2f6db5;
+                      color: #ffffff;
+                      display: flex;
+                      align-items: center;
+                      justify-content: center;
+                      font-size: 17px;
+                    "
+                    >2</b
+                  ><span
+                    ><b
+                      style="
+                        display: block;
+                        color: #13294b;
+                        font-size: 18px;
+                        line-height: 1.4;
+                      "
+                      >Bicara dengan laoshi</b
+                    >Laoshi menguji kemampuanmu secara live atau lewat
+                    telepon.</span
+                  >
+                </li>
+                <li
+                  style="
+                    display: grid;
+                    grid-template-columns: 38px minmax(0, 1fr);
+                    gap: 14px;
+                    align-items: start;
+                  "
+                >
+                  <b
+                    style="
+                      width: 36px;
+                      height: 36px;
+                      border-radius: 50%;
+                      background: #2f6db5;
+                      color: #ffffff;
+                      display: flex;
+                      align-items: center;
+                      justify-content: center;
+                      font-size: 17px;
+                    "
+                    >3</b
+                  ><span
+                    ><b
+                      style="
+                        display: block;
+                        color: #13294b;
+                        font-size: 18px;
+                        line-height: 1.4;
+                      "
+                      >Dapat saran kelas</b
+                    >Laoshi menyarankan kelas yang sesuai dengan
+                    kemampuanmu.</span
+                  >
+                </li>
+              </ol>
+              <a
+                href="https://wa.me/6281234569417?text=Halo%20Mandarich%20Online%2C%20saya%20ingin%20mengatur%20placement%20test%20bersama%20laoshi."
+                style="
+                  display: inline-block;
+                  background: #13294b;
+                  color: #ffffff;
+                  font-weight: 600;
+                  text-decoration: none;
+                  border-radius: 12px;
+                  padding: 14px 22px;
+                "
+                >Atur placement test</a
+              >
+            </div>
+            <img
+              src="asset/04%20Siswa/placement-test-siswa.webp"
+              class="foto-cek"
+              alt=""
+              style="
+                flex: 0 1 auto;
+                height: 400px;
+                width: auto;
+                max-width: 100%;
+                margin: 0 auto;
+                display: block;
+                object-fit: contain;
+                object-position: bottom;
+              "
+            />
+          </div>
+        </section>
+
+        <section style="background: #f4f7fb">
+          <div
+            style="
+              max-width: 1160px;
+              margin: 0 auto;
+              padding: clamp(48px, 8vw, 104px) 24px;
+            "
+          >
+            <h2
+              style="
+                margin: 0;
+                color: #13294b;
+                font-size: clamp(28px, 3.3vw, 40px);
+                line-height: 1.2;
+                letter-spacing: -0.02em;
+                font-weight: 700;
+              "
+            >
+              Setelah kamu menghubungi admin
+            </h2>
+            <ol
+              style="
+                list-style: none;
+                margin: 36px 0 0;
+                padding: 0;
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+                gap: 28px;
+              "
+            >
+              <li style="border-top: 3px solid #2f6db5; padding-top: 18px">
+                <b
+                  style="
+                    display: block;
+                    color: #13294b;
+                    font-size: 19px;
+                    line-height: 1.35;
+                    margin-bottom: 6px;
+                  "
+                  >1. Ceritakan tujuanmu</b
+                >Admin menanyakan pengalaman belajar dan jam yang cocok.
+              </li>
+              <li style="border-top: 3px solid #2f6db5; padding-top: 18px">
+                <b
+                  style="
+                    display: block;
+                    color: #13294b;
+                    font-size: 19px;
+                    line-height: 1.35;
+                    margin-bottom: 6px;
+                  "
+                  >2. Pastikan levelnya</b
+                >Pemula langsung ke Basic. HSK 1 menunjukkan bukti belajar, HSK
+                2 ikut placement test bersama laoshi.
+              </li>
+              <li style="border-top: 3px solid #2f6db5; padding-top: 18px">
+                <b
+                  style="
+                    display: block;
+                    color: #13294b;
+                    font-size: 19px;
+                    line-height: 1.35;
+                    margin-bottom: 6px;
+                  "
+                  >3. Daftar dan bayar</b
+                >Hanya lewat admin resmi, setelah kelas dan jadwalnya jelas.
+              </li>
+              <li style="border-top: 3px solid #2f6db5; padding-top: 18px">
+                <b
+                  style="
+                    display: block;
+                    color: #13294b;
+                    font-size: 19px;
+                    line-height: 1.35;
+                    margin-bottom: 6px;
+                  "
+                  >4. Masuk kelas</b
+                >Kamu menerima jadwal, tautan VooV, modul, dan buku latihan.
+              </li>
+            </ol>
+          </div>
+        </section>
+        <section
+          id="belajar"
+          style="
+            max-width: 1160px;
+            margin: 0 auto;
+            padding: clamp(48px, 8vw, 104px) 24px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 44px 72px;
+          "
+        >
+          <div style="flex: 1 1 340px">
+            <h2
+              style="
+                margin: 0 0 16px;
+                color: #13294b;
+                font-size: clamp(28px, 3.3vw, 40px);
+                line-height: 1.2;
+                letter-spacing: -0.02em;
+                font-weight: 700;
+              "
+            >
+              Isi satu pertemuan
+            </h2>
+            <p style="margin: 0 0 28px; font-size: 18px">
+              Setiap 60 menit punya susunan yang tetap, jadi kamu tahu apa yang
+              akan dikerjakan.
+            </p>
+            <div
+              style="
+                border: 1px solid #e0e7f0;
+                border-radius: 16px;
+                overflow: hidden;
+                font-size: 16px;
+              "
+            >
+              <div
+                style="
+                  display: grid;
+                  grid-template-columns: 76px 1fr 1fr;
+                  padding: 12px 18px;
+                  background: #f4f7fb;
+                  color: #13294b;
+                  font-weight: 600;
+                "
+              >
+                <span>Zona</span><span>Sesi 1</span><span>Sesi 2</span>
+              </div>
+              <div
+                style="
+                  display: grid;
+                  grid-template-columns: 76px 1fr 1fr;
+                  padding: 12px 18px;
+                  border-top: 1px solid #e0e7f0;
+                "
+              >
+                <b style="color: #13294b">WIB</b><span>19.00–20.00</span
+                ><span>20.00–21.00</span>
+              </div>
+              <div
+                style="
+                  display: grid;
+                  grid-template-columns: 76px 1fr 1fr;
+                  padding: 12px 18px;
+                  border-top: 1px solid #e0e7f0;
+                "
+              >
+                <b style="color: #13294b">WITA</b><span>20.00–21.00</span
+                ><span>21.00–22.00</span>
+              </div>
+              <div
+                style="
+                  display: grid;
+                  grid-template-columns: 76px 1fr 1fr;
+                  padding: 12px 18px;
+                  border-top: 1px solid #e0e7f0;
+                "
+              >
+                <b style="color: #13294b">WIT</b><span>21.00–22.00</span
+                ><span>22.00–23.00</span>
+              </div>
+            </div>
+          </div>
+          <div style="flex: 1.3 1 420px; display: flex; flex-direction: column">
+            <div
+              class="langkah-kelas"
+              style="
+                display: grid;
+                grid-template-columns: 104px minmax(0, 1fr);
+                gap: 20px;
+                padding: 0 0 24px;
+              "
+            >
+              <b style="color: #2f6db5; font-size: 18px">10 menit</b>
+              <div>
+                <b style="color: #13294b; font-size: 19px">Setor kosakata</b
+                ><br />Laoshi menanyakan kata dari bab sebelumnya.
+              </div>
+            </div>
+            <div
+              class="langkah-kelas"
+              style="
+                display: grid;
+                grid-template-columns: 104px minmax(0, 1fr);
+                gap: 20px;
+                padding: 24px 0;
+                border-top: 1px solid #e3e9f1;
+              "
+            >
+              <b style="color: #2f6db5; font-size: 18px">25 menit</b>
+              <div>
+                <b style="color: #13294b; font-size: 19px">Materi inti</b
+                ><br />Kosakata, teks, dan tata bahasa baru beserta contoh
+                pelafalannya.
+              </div>
+            </div>
+            <div
+              class="langkah-kelas"
+              style="
+                display: grid;
+                grid-template-columns: 104px minmax(0, 1fr);
+                gap: 20px;
+                padding: 24px 0;
+                border-top: 1px solid #e3e9f1;
+              "
+            >
+              <b style="color: #2f6db5; font-size: 18px">15 menit</b>
+              <div>
+                <b style="color: #13294b; font-size: 19px">Latihan bersama</b
+                ><br />Siswa menjawab bergantian dan dikoreksi langsung.
+              </div>
+            </div>
+            <div
+              class="langkah-kelas"
+              style="
+                display: grid;
+                grid-template-columns: 104px minmax(0, 1fr);
+                gap: 20px;
+                padding: 24px 0 0;
+                border-top: 1px solid #e3e9f1;
+              "
+            >
+              <b style="color: #2f6db5; font-size: 18px">10 menit</b>
+              <div>
+                <b style="color: #13294b; font-size: 19px">Penutup</b
+                ><br />Rangkuman dan tugas untuk pertemuan berikutnya.
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section style="background: #ffffff">
+          <div
+            style="
+              max-width: 1160px;
+              margin: 0 auto;
+              padding: clamp(48px, 8vw, 104px) 24px;
+              display: flex;
+              flex-wrap: wrap;
+              align-items: center;
+              gap: 40px 64px;
+            "
+          >
+            <img
+              src="asset/05%20Suasana/gedung-pare.webp"
+              alt="Siswa di depan gedung Mandarich Chinese School, Pare"
+              style="
+                flex: 1.3 1 420px;
+                width: 100%;
+                max-width: 620px;
+                border-radius: 20px;
+                display: block;
+              "
+            />
+            <div style="flex: 1 1 320px">
+              <h2
+                style="
+                  margin: 0 0 16px;
+                  color: #13294b;
+                  font-size: clamp(28px, 3.3vw, 40px);
+                  line-height: 1.2;
+                  letter-spacing: -0.02em;
+                  font-weight: 700;
+                "
+              >
+                Bagian dari Mandarich Chinese School
+              </h2>
+              <p style="margin: 0 0 18px; font-size: 18px">
+                Kelas online ini dikelola lembaga kursus yang nyata di Pare,
+                Kediri, dengan gedung, laoshi, dan kelas tatap muka yang
+                berjalan.
+              </p>
+              <a
+                href="https://mandarich.id/tentang-kami/"
+                style="font-weight: 600"
+                >Kenali kelas di Pare</a
+              >
+            </div>
+          </div>
+        </section>
+
+        <section
+          id="tanya"
+          style="
+            max-width: 1160px;
+            margin: 0 auto;
+            padding: clamp(48px, 8vw, 104px) 24px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 32px 72px;
+          "
+        >
+          <h2
+            style="
+              margin: 0;
+              flex: 1 1 280px;
+              color: #13294b;
+              font-size: clamp(28px, 3.3vw, 40px);
+              line-height: 1.2;
+              letter-spacing: -0.02em;
+              font-weight: 700;
+            "
+          >
+            Pertanyaan yang sering muncul
+          </h2>
+          <div style="flex: 2 1 440px">
+            <sc-for list="{{ faq }}" as="f" hint-placeholder-count="5"
+              ><div style="border-bottom: 1px solid #dce4ee">
+                <button
+                  onClick="{{ f.buka }}"
+                  aria-expanded="{{ f.terbuka }}"
+                  style="
+                    font: inherit;
+                    font-size: 18px;
+                    font-weight: 600;
+                    color: #13294b;
+                    background: none;
+                    border: 0;
+                    width: 100%;
+                    text-align: left;
+                    padding: 20px 0;
+                    display: flex;
+                    justify-content: space-between;
+                    gap: 20px;
+                    cursor: pointer;
+                  "
+                >
+                  <span>{{ f.t }}</span
+                  ><span
+                    aria-hidden="true"
+                    style="color: #2f6db5; font-size: 24px; line-height: 1.2"
+                    >{{ f.tanda }}</span
+                  ></button
+                ><sc-if
+                  value="{{ f.terbuka }}"
+                  hint-placeholder-val="{{ false }}"
+                  ><p style="margin: 0; padding: 0 40px 22px 0">
+                    {{ f.j }}
+                  </p></sc-if
+                >
+              </div></sc-for
+            >
+          </div>
+        </section>
+
+        <section
+          style="
+            max-width: 1160px;
+            margin: 0 auto;
+            padding: 0 24px clamp(48px, 8vw, 96px);
+          "
+        >
+          <div
+            style="
+              background: #13294b;
+              color: #c9d6e8;
+              border-radius: 24px;
+              padding: clamp(32px, 5vw, 60px);
+              display: flex;
+              flex-wrap: wrap;
+              align-items: center;
+              justify-content: space-between;
+              gap: 24px 48px;
+            "
+          >
+            <div style="flex: 1 1 400px">
+              <h2
+                style="
+                  margin: 0 0 10px;
+                  color: #ffffff;
+                  font-size: clamp(28px, 3.3vw, 40px);
+                  line-height: 1.2;
+                  letter-spacing: -0.02em;
+                  font-weight: 700;
+                "
+              >
+                Masih ada yang ingin ditanyakan?
+              </h2>
+              <p style="margin: 0; font-size: 18px">
+                Tanyakan apa saja dulu. Admin membantu memilih kelas dan
+                jadwalnya.
+              </p>
+            </div>
+            <a
+              href="https://wa.me/6281234569417?text=Halo%20Mandarich%20Online%2C%20saya%20ingin%20bertanya%20tentang%20kelas%20online."
+              style="
+                background: #ffb81c;
+                color: #13294b;
+                font-weight: 700;
+                text-decoration: none;
+                border-radius: 12px;
+                padding: 16px 22px;
+                white-space: nowrap;
+              "
+              >WhatsApp 0812-3456-9417</a
+            >
+          </div>
+        </section>
+
+        <footer style="border-top: 1px solid #e3e9f1; font-size: 16px">
+          <div
+            style="
+              max-width: 1160px;
+              margin: 0 auto;
+              padding: 48px 24px 32px;
+              display: grid;
+              grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+              gap: 32px 24px;
+            "
+          >
+            <div>
+              <img
+                src="asset/01%20Logo/logo-mandarich-online-navy.svg"
+                alt="Mandarich Chinese School"
+                style="
+                  width: 160px;
+                  height: 40px;
+                  display: block;
+                  margin-bottom: 14px;
+                "
+              />Kelas jarak jauh dari Mandarich Chinese School, Pare, Kediri.
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 10px">
+              <b style="color: #13294b">Program</b
+              ><a href="#program" style="color: #44536a; text-decoration: none"
+                >Basic Mandarin</a
+              ><a href="#program" style="color: #44536a; text-decoration: none"
+                >HSK 1</a
+              ><a href="#program" style="color: #44536a; text-decoration: none"
+                >HSK 2</a
+              >
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 10px">
+              <b style="color: #13294b">Informasi</b
+              ><a href="#belajar" style="color: #44536a; text-decoration: none"
+                >Cara belajar</a
+              ><a href="#tanya" style="color: #44536a; text-decoration: none"
+                >Tanya jawab</a
+              ><a href="#tanya" style="color: #44536a; text-decoration: none"
+                >Tentang kami</a
+              ><span>Syarat dan ketentuan</span><span>Kebijakan privasi</span>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 10px">
+              <b style="color: #13294b">Mandarich.id</b
+              ><a
+                href="https://mandarich.id/program/"
+                style="color: #44536a; text-decoration: none"
+                >Kelas tatap muka</a
+              ><a
+                href="https://mandarich.id/kosakata-hsk-1/"
+                style="color: #44536a; text-decoration: none"
+                >Kosakata HSK 1</a
+              ><a
+                href="https://mandarich.id/kosakata-hsk-2/"
+                style="color: #44536a; text-decoration: none"
+                >Kosakata HSK 2</a
+              ><a
+                href="https://mandarich.id/blog/"
+                style="color: #44536a; text-decoration: none"
+                >Artikel</a
+              >
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 10px">
+              <b style="color: #13294b">Ikuti kami</b
+              ><a
+                href="https://www.instagram.com/mandarichonline/"
+                style="color: #44536a; text-decoration: none"
+                >Instagram @mandarichonline</a
+              ><span>TikTok @mandarichonline</span>
+            </div>
+          </div>
+          <div style="border-top: 1px solid #e3e9f1">
+            <div
+              class="bar-bawah"
+              style="
+                max-width: 1160px;
+                margin: 0 auto;
+                padding: 20px 24px 24px;
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: space-between;
+                gap: 8px 24px;
+                font-size: 15px;
+              "
+            >
+              <span>© 2026 Mandarich Online</span
+              ><span
+                >Powered by
+                <a href="https://mandarich.id" style="font-weight: 700"
+                  >Mandarich.id</a
+                ></span
+              >
+            </div>
+          </div>
+        </footer>
+      </div>
+    </template>
+    <div id="R"></div>
+
+    <script>
+      class DCLogic {
+        constructor() {}
+        setState(o) {
+          Object.assign(this.state, o);
+          gambar();
+        }
+      }
+
+      class Component extends DCLogic {
+        constructor(p) {
+          super(p);
+          this.state = { b: 0, p: 0, agung: false, ida: false, wafi: false };
+        }
+        renderVals() {
+          const q = [
+            [
+              "Saya belum bisa sama sekali. Boleh ikut?",
+              "Boleh. Basic Mandarin dibuat untuk pemula dan tidak punya syarat masuk.",
+            ],
+            [
+              "Apakah kelasnya hanya sampai HSK 2?",
+              "Untuk saat ini, ya. Setelah HSK 2, kami bantu memilih langkah berikutnya sesuai tujuanmu.",
+            ],
+            [
+              "Bagaimana placement test dilakukan?",
+              "Langsung bersama laoshi, secara live atau lewat telepon. Admin menentukan jadwalnya setelah berkoordinasi denganmu dan laoshi.",
+            ],
+            [
+              "Apa yang perlu disiapkan?",
+              "Laptop atau HP, aplikasi VooV Meeting, internet yang stabil, dan mikrofon. Tautan kelas dikirim setelah pendaftaran.",
+            ],
+            [
+              "Apakah e-sertifikatnya sertifikat resmi HSK?",
+              "Bukan. E-sertifikat menunjukkan kamu lulus kursus di Mandarich Online. Sertifikat HSK diperoleh lewat ujian resmi.",
+            ],
+            [
+              "Berapa batas usia peserta?",
+              "Peserta berusia 15 sampai 30 tahun. Orang tua boleh ikut bertanya sebelum mendaftar.",
+            ],
+          ];
+          this.programs = [
+            {
+              nama: "Basic",
+              judul: "Target kemampuan setelah Basic Mandarin",
+              bisa: [
+                "Membaca pinyin dan membedakan empat nada",
+                "Mengucapkan bunyi dasar Mandarin dengan benar",
+                "Menyapa, memperkenalkan diri, dan melakukan percakapan dasar",
+              ],
+              lanjut: "masuk ke HSK 1 dengan fondasi yang rapi.",
+              n: 16,
+              biaya: "Rp649.000",
+              hari: "Senin–Kamis",
+            },
+            {
+              nama: "HSK 1",
+              judul: "Target kemampuan setelah HSK 1",
+              bisa: [
+                "Menguasai 300 kosakata HSK 1 sesuai HSK 3.0",
+                "Memperkenalkan diri, menyebut tanggal, jam, dan nomor telepon",
+                "Menanyakan harga, lokasi, dan cuaca",
+                "Bercerita tentang kegiatan dan rencana perjalanan",
+                "Mengerjakan soal dengan format ujian HSK 1",
+              ],
+              lanjut: "mengikuti ujian resmi HSK 1 atau melanjutkan ke HSK 2.",
+              n: 16,
+              biaya: "Rp649.000",
+              hari: "Senin–Kamis",
+            },
+            {
+              nama: "HSK 2",
+              judul: "Target kemampuan setelah HSK 2",
+              bisa: [
+                "Menguasai total 500 kosakata HSK 1 dan 2 sesuai HSK 3.0",
+                "Memakai tata bahasa HSK 2 dalam kalimat yang lebih lengkap",
+                "Mengikuti percakapan sehari-hari yang lebih panjang",
+                "Mengerjakan soal dengan format ujian HSK 2",
+              ],
+              lanjut:
+                "mengikuti ujian resmi HSK 2, menyiapkan studi ke China, atau memperdalam Mandarin untuk karier.",
+              n: 20,
+              biaya: "Rp749.000",
+              hari: "Senin–Jumat",
+            },
+          ];
+          const { b, p } = this.state;
+          const g = this.programs;
+          const orang = (k) => ({
+            terbuka: this.state[k],
+            teks: this.state[k] ? "Tutup profil" : "Lihat profil lengkap",
+            klik: () => this.setState({ [k]: !this.state[k] }),
+          });
+          return {
+            agung: orang("agung"),
+            ida: orang("ida"),
+            wafi: orang("wafi"),
+            tab: g.map((x, n) => ({
+              nama: x.nama,
+              aktif: n === p,
+              warna: n === p ? "#ffffff" : "#13294B",
+              latar: n === p ? "#2F6DB5" : "#ffffff",
+              garis: n === p ? "#2F6DB5" : "#C9D4E3",
+              pilih: () => this.setState({ p: n }),
+            })),
+            prog: {
+              ...g[p],
+              terima: [
+                g[p].n + " jam kelas live bersama laoshi",
+                "Kelas semi private, maksimal 6 orang",
+                "Koreksi pelafalan di setiap pertemuan",
+                "Modul utama dan buku latihan",
+                "Ujian akhir dan e-sertifikat bagi yang lulus",
+              ],
+              jadwal: g[p].n + " pertemuan, " + g[p].hari,
+            },
+            faq: q.map((x, n) => ({
+              t: x[0],
+              j: x[1],
+              terbuka: n === b,
+              tanda: n === b ? "–" : "+",
+              buka: () => this.setState({ b: n === b ? -1 : n }),
+            })),
+          };
+        }
+      }
+
+      const C = new Component();
+      const T = document.getElementById("T"),
+        R = document.getElementById("R");
+      const L = (e, c) =>
+        e.trim() === "false"
+          ? false
+          : e
+              .trim()
+              .split(".")
+              .reduce((a, k) => (a == null ? a : a[k]), c);
+      const H = /\{\{\s*(.*?)\s*\}\}/g;
+      function ol(n, c) {
+        if (n.nodeType === 3) {
+          if (H.test(n.data)) n.data = n.data.replace(H, (_, e) => L(e, c));
+          return;
+        }
+        if (n.nodeType !== 1) {
+          return;
+        }
+        const t = n.localName;
+        if (t === "sc-for") {
+          const l = L(n.getAttribute("list").replace(/[{}]/g, ""), c),
+            a = n.getAttribute("as");
+          const f = document.createDocumentFragment();
+          for (const x of l) {
+            for (const ch of [...n.childNodes]) {
+              const k = ch.cloneNode(true);
+              const w = document.createElement("div");
+              w.append(k);
+              ol(k, { ...c, [a]: x });
+              f.append(...w.childNodes);
+            }
+          }
+          n.replaceWith(f);
+          return;
+        }
+        if (t === "sc-if") {
+          const v = L(n.getAttribute("value").replace(/[{}]/g, ""), c);
+          if (!v) {
+            n.remove();
+            return;
+          }
+          const ch = [...n.childNodes];
+          n.replaceWith(...ch);
+          ch.forEach((x) => ol(x, c));
+          return;
+        }
+        for (const a of [...n.attributes]) {
+          if (a.name === "onclick") {
+            const f = L(a.value.replace(/[{}]/g, ""), c);
+            n.removeAttribute("onclick");
+            n.addEventListener("click", f);
+          } else if (a.value.includes("{{"))
+            n.setAttribute(
+              a.name,
+              a.value.replace(H, (_, e) => L(e, c)),
+            );
+        }
+        [...n.childNodes].forEach((x) => ol(x, c));
+      }
+      function renderPanel(program) {
+        const panel = document.querySelector(".panel-hasil");
+        const target = panel.querySelector("[data-panel-title]");
+        const next = panel.querySelector("[data-panel-next]");
+        const lists = panel.querySelectorAll("ul");
+        target.textContent = program.judul;
+        next.innerHTML = `<b style="color: #13294b">Langkah berikutnya:</b> ${program.lanjut}`;
+        lists[0].innerHTML = program.bisa.map((item) => `<li style="display: flex; gap: 12px; color: #13294b"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M4 11.5l4.6 4.6L18 6.5" stroke="#2F6DB5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>${item}</span></li>`).join("");
+        lists[1].innerHTML = [program.n + " jam kelas live bersama laoshi", "Kelas semi private, maksimal 6 orang", "Koreksi pelafalan di setiap pertemuan", "Modul utama dan buku latihan", "Ujian akhir dan e-sertifikat bagi yang lulus"].map((item) => `<li style="display: flex; gap: 12px"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M4 11.5l4.6 4.6L18 6.5" stroke="#FFB81C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>${item}</span></li>`).join("");
+        const price = panel.querySelector("b[style*='font-size: 30px']");
+        price.textContent = program.biaya;
+        price.nextSibling.textContent = `${program.n} pertemuan, ${program.hari}`;
+      }
+
+      function updateTabs(index) {
+        document.querySelectorAll(".tab-hasil").forEach((tab, tabIndex) => {
+          const active = tabIndex === index;
+          tab.setAttribute("aria-pressed", active);
+          tab.style.color = active ? "#ffffff" : "#13294B";
+          tab.style.background = active ? "#2F6DB5" : "#ffffff";
+          tab.style.borderColor = active ? "#2F6DB5" : "#C9D4E3";
+        });
+        renderPanel(C.programs[index]);
+      }
+
+      function gambar() {
+        const f = T.content.cloneNode(true);
+        const d = document.createElement("div");
+        d.append(f);
+        const v = C.renderVals();
+        [...d.childNodes].forEach((x) => ol(x, v));
+        R.replaceChildren(...d.childNodes);
+      }
+      gambar();
+      document.querySelectorAll(".tab-hasil").forEach((tab) => {
+        tab.addEventListener("click", () => updateTabs(Number(tab.dataset.programIndex)));
+      });
+    </script>
+  </body>
+</html>

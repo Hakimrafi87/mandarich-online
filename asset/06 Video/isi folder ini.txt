@@ -1,0 +1,6 @@
+Video
+
+Yang ditaruh di sini:
+video-laoshi-agung.mp4, video-laoshi-ida.mp4, video-laoshi-wafi.mp4, poster-laoshi-[nama].webp, teks-laoshi-[nama].vtt
+
+Ukuran dan format: lihat 03 Panduan Desain Grafis dan Aset.pdf

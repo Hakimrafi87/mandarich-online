@@ -1,0 +1,20 @@
+{
+  "name": "Mandarich Online",
+  "short_name": "Mandarich Online",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#13294B",
+  "icons": [
+    {
+      "src": "/asset/02%20Favicon/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/asset/02%20Favicon/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

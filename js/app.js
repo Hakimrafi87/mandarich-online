@@ -138,6 +138,14 @@
     if (year) year.textContent = config.site?.copyrightYear || new Date().getFullYear();
   }
 
+  function wirePrices() {
+    document.querySelectorAll("[data-harga]").forEach((el) => {
+      const slug = el.dataset.harga;
+      const program = config.programs?.find((p) => p.slug === slug);
+      if (program?.biaya) el.textContent = program.biaya;
+    });
+  }
+
   function wireProgramTabs() {
     const tabs = document.querySelectorAll(".tab-hasil");
     const panels = document.querySelectorAll(".panel-hasil-static");
@@ -194,6 +202,7 @@
     wireWhatsApp();
     wireExternalLinks();
     wireCopyright();
+    wirePrices();
     markActiveNavigation();
     wireProgramTabs();
     wireProgramSelection();
